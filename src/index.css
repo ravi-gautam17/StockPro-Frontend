@@ -1,0 +1,104 @@
+:root {
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  color: #1a1a2e;
+  background: #f4f6f8;
+  line-height: 1.5;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+}
+a {
+  color: #0d6efd;
+}
+.layout {
+  display: flex;
+  min-height: 100vh;
+}
+.sidebar {
+  width: 220px;
+  background: #16213e;
+  color: #eaeaea;
+  padding: 1rem 0;
+}
+.sidebar h1 {
+  font-size: 1.1rem;
+  margin: 0 1rem 1rem;
+  font-weight: 600;
+}
+.sidebar a {
+  display: block;
+  padding: 0.55rem 1rem;
+  color: #cbd5e1;
+  text-decoration: none;
+}
+.sidebar a:hover,
+.sidebar a.active {
+  background: #0f3460;
+  color: #fff;
+}
+main {
+  flex: 1;
+  padding: 1.5rem 2rem;
+}
+.card {
+  background: #fff;
+  border-radius: 8px;
+  padding: 1.25rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+  margin-bottom: 1rem;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+}
+th,
+td {
+  text-align: left;
+  padding: 0.5rem 0.75rem;
+  border-bottom: 1px solid #e9ecef;
+}
+th {
+  font-weight: 600;
+  color: #495057;
+}
+button,
+.btn {
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  padding: 0.45rem 1rem;
+  font-size: 0.9rem;
+  background: #0d6efd;
+  color: #fff;
+}
+button.secondary {
+  background: #6c757d;
+}
+button.danger {
+  background: #dc3545;
+}
+input,
+select {
+  padding: 0.4rem 0.6rem;
+  border: 1px solid #ced4da;
+  border-radius: 6px;
+  margin-right: 0.5rem;
+}
+.form-row {
+  margin-bottom: 0.75rem;
+}
+.error {
+  color: #b02a37;
+  font-size: 0.875rem;
+}
+.tag {
+  display: inline-block;
+  padding: 0.15rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  background: #e7f1ff;
+}
